@@ -12,8 +12,21 @@ To write a Python program that defines a function which accepts two values and r
 
 ## 🧾 Program
 
-Add code Here
+```python
+def result(a, b):
+    return a % b
+
+first_number = int(input("Enter the first number: "))
+second_number = int(input("Enter the second number: "))
+print(result(first_number, second_number))
+```
 
 ## Output
 
+
+![Question 2 Program Output](assets/Question-2-Output.png)
+
 ## Result
+
+
+The program was executed successfully and the expected output was obtained.
